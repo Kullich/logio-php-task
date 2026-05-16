@@ -1,0 +1,17 @@
+{
+  "name": "patrik/logio-ukol",
+  "description": "OOP PHP solution for product detail lookup with cache and request counting.",
+  "type": "project",
+  "license": "proprietary",
+  "autoload": {
+    "psr-4": {
+      "LogioUkol\\": "src/"
+    }
+  },
+  "scripts": {
+    "test": "php tests/ProductDetailServiceTest.php"
+  },
+  "require": {
+    "php": ">=8.1"
+  }
+}
